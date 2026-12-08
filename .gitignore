@@ -11,6 +11,7 @@ tls_certs/
 tls_export/
 duckdns.ini
 *.ini
+*.pem
 *privkey*.pem
 *.key
 .env
